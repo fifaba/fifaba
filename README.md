@@ -1,11 +1,8 @@
-# Cyber（fifaba）
+# fifaba · 作品集 / Portfolio
 
 > 語言 / Language：中文（上半）｜English（下半）
 
-十年以上企業運營管理經驗，現在用 Python 把重複的手工報表變成「放數據 → 雙擊 → 收報表」。
-求職方向：香港（九龍 / 港島）運營分析、數據分析，以及遠程數據分析崗位。
-
-## 精選作品（自己寫的，全部標了 `portfolio` topic）
+## 作品（自己寫的，全部標了 `portfolio` topic）
 
 | 專案 | 解決什麼問題 | 技術 |
 | --- | --- | --- |
@@ -14,9 +11,9 @@
 | [cli-anything-powerbi](https://github.com/fifaba/cli-anything-powerbi) | 用 `spec.json` + CSV/XLSX 自動產出可直接開的 Power BI PBIP 專案（含自查） | Python · Power BI · PBIP/TMDL |
 | [game-and-watch-manhole](https://github.com/fifaba/game-and-watch-manhole) | 1981 Game & Watch《MANHOLE》復刻：桌面版 + [瀏覽器即玩](https://fifaba.github.io/game-and-watch-manhole/) | Python · tkinter · HTML5 |
 
-只看我的作品集：[`?tab=repositories&q=topic%3Aportfolio`](https://github.com/fifaba?tab=repositories&q=topic%3Aportfolio)
+只看這些作品：[`?tab=repositories&q=topic%3Aportfolio`](https://github.com/fifaba?tab=repositories&q=topic%3Aportfolio)
 
-## Fork 的學習倉庫（不裝作自己的作品）
+## Fork 的倉庫（學習參考，非本人作品）
 
 | 倉庫 | 用途 |
 | --- | --- |
@@ -35,12 +32,9 @@ Python（pandas / NumPy / matplotlib / openpyxl / python-docx）、SQL、Power B
 
 ---
 
-# Cyber (fifaba)
+# fifaba · Portfolio
 
-15+ years in business operations management, now using Python to turn repetitive reporting into "drop the data → double-click → get the report".
-Open to operations analytics / data analyst roles in Hong Kong (Kowloon, Hong Kong Island) and remote data analyst positions.
-
-## Selected projects (all self-built, tagged portfolio)
+## Projects (all self-built, tagged `portfolio`)
 
 | Project | What it solves | Stack |
 | --- | --- | --- |
@@ -49,9 +43,9 @@ Open to operations analytics / data analyst roles in Hong Kong (Kowloon, Hong Ko
 | [cli-anything-powerbi](https://github.com/fifaba/cli-anything-powerbi) | Turns a `spec.json` plus CSV/XLSX into an openable Power BI PBIP project, with self-check | Python · Power BI · PBIP/TMDL |
 | [game-and-watch-manhole](https://github.com/fifaba/game-and-watch-manhole) | Remake of Nintendo's 1981 Game & Watch "MANHOLE": desktop build + [play in browser](https://fifaba.github.io/game-and-watch-manhole/) | Python · tkinter · HTML5 |
 
-Portfolio only: [`?tab=repositories&q=topic%3Aportfolio`](https://github.com/fifaba?tab=repositories&q=topic%3Aportfolio)
+Projects only: [`?tab=repositories&q=topic%3Aportfolio`](https://github.com/fifaba?tab=repositories&q=topic%3Aportfolio)
 
-## Forked learning repos (not claimed as my own work)
+## Forked repos (learning references, not my own work)
 
 | Repo | Why it is here |
 | --- | --- |
