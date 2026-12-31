@@ -1,19 +1,15 @@
-# Cyber (fifaba) · English
+# fifaba · Portfolio (English)
 
 > 語言 / Language：[中文](README.zh.md)｜English（this file）
 
-15+ years in business operations management. Reporting used to be manual assembly; now it is a repeatable Python pipeline — drop the data in, double-click, and Excel, a Word summary and an anomaly list come out together.
-
-**Open to**: operations analytics / data analyst roles in Hong Kong (Kowloon, Hong Kong Island), plus remote data analyst positions.
-
-## Portfolio (self-built)
+## Projects
 
 All four repos carry the `portfolio` topic, so this link filters them out of everything else:
 [`github.com/fifaba?tab=repositories&q=topic%3Aportfolio`](https://github.com/fifaba?tab=repositories&q=topic%3Aportfolio)
 
 ### 1. monthly-report-automation — monthly ops reporting
 
-The month-end reporting loop for multi-store retail: load raw line items → clean anomalies → compute core metrics → export an Excel workbook (with native charts), a Word management summary and a CSV anomaly list.
+The month-end reporting loop for multi-store retail: load raw line items → clean anomalies → compute core metrics → export an Excel workbook (with native charts), a Word summary and a CSV anomaly list.
 
 - Stack: Python · pandas · openpyxl · python-docx
 - Verified: bundled demo data reads 1,906 rows, 1,901 valid, net revenue 1,895,670, 697 orders, average ticket 2,732, 10 anomalies; Excel output has 8 worksheets and 2 native charts; `tests/smoke_test.py` passes 19 assertions
@@ -24,7 +20,7 @@ The month-end reporting loop for multi-store retail: load raw line items → cle
 Lead–lag correlation between the Hong Kong private domestic price index and the Hang Seng Properties Index (^HSNP), 2015-01 to 2026-10.
 
 - Stack: Python · Jupyter Notebook · time-series statistics
-- Output: notebook + 6-page bilingual README + analysis report
+- Output: notebook + bilingual README + analysis report
 - Repo: [hk-property-price-analysis](https://github.com/fifaba/hk-property-price-analysis)
 
 ### 3. cli-anything-powerbi — generated Power BI projects
@@ -43,7 +39,7 @@ A remake of Nintendo's 1981 Game & Watch "MANHOLE": Python/tkinter desktop build
 - Play instantly: [fifaba.github.io/game-and-watch-manhole](https://fifaba.github.io/game-and-watch-manhole/)
 - Repo: [game-and-watch-manhole](https://github.com/fifaba/game-and-watch-manhole)
 
-## Forked repos (learning only, not claimed as my work)
+## Forked repos (learning references, not my own work)
 
 | Repo | Why it is here |
 | --- | --- |
@@ -51,7 +47,7 @@ A remake of Nintendo's 1981 Game & Watch "MANHOLE": Python/tkinter desktop build
 | [SponsorBlock](https://github.com/fifaba/SponsorBlock) | Reference for browser-extension engineering structure |
 | [awesome-vpn](https://github.com/fifaba/awesome-vpn) | Reference for curating and maintaining a data list |
 
-All three carry `learning` + `fork` topics, kept separate from the portfolio; the profile Pinned section only pins the four portfolio repos.
+All three carry `learning` + `fork` topics, kept separate from the projects; the profile Pinned section only pins the four projects.
 
 ## Tech stack
 
@@ -63,7 +59,7 @@ All three carry `learning` + `fork` topics, kept separate from the portfolio; th
 
 | What you want | Where to go |
 | --- | --- |
-| My portfolio | [`?tab=repositories&q=topic%3Aportfolio`](https://github.com/fifaba?tab=repositories&q=topic%3Aportfolio) |
+| Projects | [`?tab=repositories&q=topic%3Aportfolio`](https://github.com/fifaba?tab=repositories&q=topic%3Aportfolio) |
 | All repos I wrote (no forks) | [`?tab=repositories&type=source`](https://github.com/fifaba?tab=repositories&type=source) |
 | Forks I learn from | [`?tab=repositories&type=fork`](https://github.com/fifaba?tab=repositories&type=fork) |
 | Chinese version | [README.zh.md](README.zh.md) |
