@@ -40,7 +40,7 @@ Python（pandas / NumPy / matplotlib / openpyxl / python-docx）、SQL、Power B
 15+ years in business operations management, now using Python to turn repetitive reporting into "drop the data → double-click → get the report".
 Open to operations analytics / data analyst roles in Hong Kong (Kowloon, Hong Kong Island) and remote data analyst positions.
 
-## Selected projects (all self-built, tagged `portfolio`)
+## Selected projects (all self-built, tagged portfolio)
 
 | Project | What it solves | Stack |
 | --- | --- | --- |
@@ -66,4 +66,4 @@ Python (pandas / NumPy / matplotlib / openpyxl / python-docx), SQL, Power BI (PB
 ## Docs
 
 - Full Chinese version: [README.zh.md](README.zh.md)
-- 完整英文版（本檔下半為英文摘要）：[README.en.md](README.en.md)
+- Full English version: [README.en.md](README.en.md)
