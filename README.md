@@ -34,7 +34,7 @@ Python（pandas / NumPy / matplotlib / openpyxl / python-docx）、SQL、Power B
 
 # fifaba · Portfolio
 
-## Projects (all self-built, tagged `portfolio`)
+## Projects (all self-built, tagged portfolio)
 
 | Project | What it solves | Stack |
 | --- | --- | --- |
